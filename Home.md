@@ -1,3 +1,9 @@
+## Group chat
+
+https://containerqueries.slack.com
+
+Sign up [here](https://join.slack.com/t/containerqueries/shared_invite/enQtMzA2OTc5MDUwNjk1LTEwMWEzNjcwMTY1MGYzYWMyOGMxM2MzNDM1OGZjMjM3NDNiMDMxYTk0YjQxN2FjYTZkYmZkMDZmOWE1ODRkZWI).
+
 ## Upcoming events
 
 ### (TBD) Kick off meeting
@@ -32,4 +38,3 @@ Tommy Hodgins presents a huge range of possible use cases for his [EQCSS project
 Michael Scharnagl presents further [Use cases for container queries](https://justmarkup.com/log/2016/02/use-cases-for-container-queries/) including modular components, 3rd-party widgets and responsive images.
 
 Andy Kirk presents some [techniques for working around the lack of container queries](https://www.sitepoint.com/responsive-css-patterns-without-media-queries/) including use of the [Fab Four technique](https://medium.freecodecamp.org/the-fab-four-technique-to-create-responsive-emails-without-media-queries-baf11fdfa848).
-
