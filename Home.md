@@ -14,7 +14,7 @@ On the agenda:
 - picking a group chair (or chairs)
 - picking a primary editor
 
-### (TBD?) @ZeeCoder talk at [React London](https://meetup.react.london)
+### (2018-02-20) @ZeeCoder talk at [React London](https://react.london)
 
 Viktor is working on and soliciting feedback on this talk [here](https://github.com/ZeeCoder/react-london-container-queries).
 
