@@ -1,3 +1,20 @@
+## Upcoming events
+
+### (TBD) Kick off meeting
+
+Please attend if you can! Scheduling Doodle [here](https://doodle.com/poll/9gc58ythnvwswanf).
+
+On the agenda:
+- picking a group chair (or chairs)
+- picking a primary editor
+
+### (TBD?) @ZeeCoder talk at [React London](https://meetup.react.london)
+
+Viktor is working on and soliciting feedback on this talk [here](https://github.com/ZeeCoder/react-london-container-queries).
+
+### (2018-06-15) Greg Whitworth talk on “container queries” at [CSS Day](https://cssday.nl/2018)
+
+
 ## Articles
 
 In [Container Queries: Once More Unto the Breach](https://alistapart.com/article/container-queries-once-more-unto-the-breach),
@@ -15,5 +32,4 @@ Tommy Hodgins presents a huge range of possible use cases for his [EQCSS project
 Michael Scharnagl presents further [Use cases for container queries](https://justmarkup.com/log/2016/02/use-cases-for-container-queries/) including modular components, 3rd-party widgets and responsive images.
 
 Andy Kirk presents some [techniques for working around the lack of container queries](https://www.sitepoint.com/responsive-css-patterns-without-media-queries/) including use of the [Fab Four technique](https://medium.freecodecamp.org/the-fab-four-technique-to-create-responsive-emails-without-media-queries-baf11fdfa848).
-
 
