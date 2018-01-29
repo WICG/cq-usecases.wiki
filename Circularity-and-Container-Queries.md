@@ -17,6 +17,6 @@ By inserting a giant loop into a once-linear process, container queries pose thr
 
 1. Browser engines, currently, are built to traverse this flow exactly once. Re-engineering them to be able to do loop-de-loops is [non](https://twitter.com/fantasai/status/818562265574084608)-[trivial](https://lists.w3.org/Archives/Public/www-style/2013Mar/0403.html).
 2. A naive implementation would let authors write code that sent browsers around the loop *INFINITY TIMES*. Which is bad.
-2. Even a sophisticated implementation fundamentally *requires* the browser to sometimes go around the loop *MULTIPLE (finite) TIMES*. Which is to say, container queries are *fundamentally* slower than media queries, and specs and implementations need to be mindful of potential performance impacts — *aka*, not open a pandora’s box of janky layout performance.
+2. Even a sophisticated implementation fundamentally *requires* the browser to do loops and run layout *MULTIPLE (finite) TIMES*. Which is to say, container queries are *fundamentally* slower than media queries, and specs and implementations need to be mindful of potential performance impacts — *aka*, not open a pandora’s box of janky layout performance.
 
 
