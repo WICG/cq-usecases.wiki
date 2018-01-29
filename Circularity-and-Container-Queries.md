@@ -1,12 +1,12 @@
 This is how your browser renders websites:
 
-![A flowchart showing that: 1. HTML and CSS get loaded and parsed into the DOM+CSSOM; 2. selectors are run to get a “render tree”; 3. the layout process generates a “box tree”; 4. pixels are actually painted to the screen](https://eric-cloudinary-res.cloudinary.com/image/upload/w_1384,q_auto,f_auto/this-is-how-your-browser-renders-websites.png)
+![A flowchart showing that: 1. HTML and CSS get loaded and parsed into the DOM+CSSOM; 2. selectors are run to get a “render tree”; 3. the layout process generates a “box tree”; 4. pixels are actually painted to the screen](https://eric-cloudinary-res.cloudinary.com/image/upload/w_1400,q_auto,f_auto/this-is-how-your-browser-renders-websites.png)
 
 Nice and linear, isn’t it?
 
 This is how your browser renders websites on container queries:
 
-![The same flowchart, but with a giant loopy arrow added, connecting the “box tree” back to the “run selectors” process](https://eric-cloudinary-res.cloudinary.com/image/upload/w_1384,q_auto,f_auto/this-is-how-your-browser-renders-websites-on-container-queries.png)
+![The same flowchart, but with a giant loopy arrow added, connecting the “box tree” back to the “run selectors” process](https://eric-cloudinary-res.cloudinary.com/image/upload/w_1400,q_auto,f_auto/this-is-how-your-browser-renders-websites-on-container-queries.png)
 
 Container queries alter a page’s layout conditionally — *based on the page’s layout*. In order to determine whether, say, a queried element is wider than 500px, we must first lay out the entire page. If we do — and the query is true — container queries tell the browser to alter things in response to the query and re-layout everything, again. At which point:
 
