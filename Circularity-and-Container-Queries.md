@@ -11,7 +11,7 @@ This is how your browser renders websites on container queries:
 Container queries alter a page’s layout conditionally — *based on the page’s layout*. In order to determine whether, say, a queried element is wider than 500px, we must first lay out the entire page. If we do — and the element is, say, 504px wide — our container query tells the browser to switch up some styles and re-layout some (maybe all) of the page, again. At which point:
 
 1. we've already done up to twice as much layout work as we’d normally have to
-2. because the layout changed, we’ll need to check *again* to see if the query is *still* true. If it *isn’t* — if the element is narrower than 500px again — we have to go back and run selectors a *third* time and, well, perhaps you can see where this is going.
+2. because the layout changed, we’ll need to check *again* to see if the query is *still* true. If it *isn’t* — if our queried element has gone back to being narrower than 500px — we have to go back and run selectors a *third* time and, well, perhaps you can see where this is going.
 
 By inserting a giant loop into a once-linear process, container queries pose three big problems:
 
