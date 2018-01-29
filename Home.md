@@ -31,6 +31,8 @@ Chris Coyer also summarises several related articles on container queries, inclu
 
 [Ethan also responded](https://ethanmarcotte.com/wrote/a-bit-more-on-container-queries/) to Paul Robert Lloyd’s [Questioning Container Queries](https://paulrobertlloyd.com/2017/04/container_queries).
 
+[The Current State of Element Queries](https://webdesign.tutsplus.com/articles/the-current-state-of-element-queries--cms-29690), by Dennis Gaebel, does a great job of summing up how thinking on this issue has evolved the years.
+
 ## Use-cases and stop-gaps
 
 Tommy Hodgins presents a huge range of possible use cases for his [EQCSS project](https://elementqueries.com) and lays out examples of what may need to be queried including numbers of child elements and scroll positions.
