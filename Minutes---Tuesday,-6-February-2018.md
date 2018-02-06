@@ -2,8 +2,8 @@
 **Marcos:** Ethan, will you lead the discussion
 
 **Ethan:** sure, I'll try to set the stage a little bit. The main tasks we have in front of us is decide on roles, such as chair, editors, etc. and what we need to get done.  
-## Introductions
 
+## Introductions
 **Marcos:** We should do a round of introductions. 
 
 In attendance: 
@@ -18,17 +18,16 @@ In attendance:
  * Eric (web dev)
  * Tantek (Mozilla, standards contributor)
 
-
 **Ethan:** this groups would make a great cast for a heist movie on containers queries!
 
 ## Roles
 **Ethan:** Eric and I were tagged as potential chairs (by Marcos) - we were not sure how that would work, so we reached out to Marcos to see how this would work. 
 
-**Ethan:** basically we see this as a partnership with the CSS folks and implementers. 
+**Ethan:** basically we see this as a partnership with the CSS folks and implementers. We are doing the first leg of the work. 
 
 **Ethan:** As developers, we understand the problem deeply from a developer perspective. So, the first phase of our work would be to focus on use cases and reqs as we understand them.    
 
-**Ethan:** looking at the Responsive Images use cases documents from the RICG was very helpful - because it outlines the problems, how the community tried to address those problems (via JS or whatever), and why those solutions were insufficient.
+**Ethan:** looking at the [Responsive Images use cases document](http://usecases.responsiveimages.org) from the RICG was very helpful - because it outlines the problems, how the community tried to address those problems (via JS or whatever), and why those solutions were insufficient.
 
 **Ethan:** so, doing something similar for our group would be good to articulate from first principles: we don't need to focus proposing a CSS solution, just describe how things are being done and what problem we are trying to solve. 
 
@@ -71,7 +70,7 @@ In attendance:
 **Marcos:** we need to work as a group - always aim to help each other out.
  
 ## Officially figure out who our chairs and editors
-Marcos explains process - audiences (community, browser vendors, and us - for our own sanity). The Chairs need to triage issues, and make sure those issues get closed - they close them, or they help find solutions to closing them. They keep things moving forward, manage the project, and moderate the discussion threads. Editors "edit". That is, they write text, the review text from contributors, they ask questions, and they help those questions get answered.  
+> Marcos explains process - audiences (community, browser vendors, and us - for our own sanity). The Chairs need to triage issues, and make sure those issues get closed - they close them, or they help find solutions to closing them. They keep things moving forward, manage the project, and moderate the discussion threads. Editors "edit". That is, they write text, the review text from contributors, they ask questions, and they help those questions get answered.  
 
 **Marcos:** try to gather what's already out there with regards to content (particularly blog posts). People have thought long and hard about this stuff already, so we should leverage as much of that as possible. 
 
@@ -90,6 +89,8 @@ Marcos explains process - audiences (community, browser vendors, and us - for ou
 **Ethan:** Keith, if there anything you want to jump onto there, that would be great.
 
 **Ethan:** Eric and I volunteer to Chair. Tommy and Keith volunteer to edit.  
+
+**Marcos**: I'd like for Ethan to also contribute text and do some editing. 
 
 **Ethan:** Thanks everyone for joining!
 
