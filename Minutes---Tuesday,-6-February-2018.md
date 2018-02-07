@@ -15,7 +15,7 @@ In attendance:
  * Keith (web dev - works on large sites, working on a book),  
  * Jason (web dev in Boston, speaker/writer interest in fonts and responsive design), 
  * James (web dev), 
- * Dan (front-end lead, works from UK at BBC),
+ * Dan (front-end lead, works from UK at Auto Trader, previously at the BBC),
  * Eric (web dev)
 
 **Ethan:** this group would make a great cast for a heist movie on containers queries!
