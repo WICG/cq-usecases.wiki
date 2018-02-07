@@ -1,7 +1,7 @@
 ## CQ kick-off meeting
 **Marcos:** Ethan, will you lead the discussion
 
-**Ethan:** sure, I'll try to set the stage a little bit. The main tasks we have in front of us is decide on roles, such as chair, editors, etc. and what we need to get done.  
+**Ethan:** sure, I'll try to set the stage a little bit. The main tasks we have in front of us are: 1. decide on roles, such as chair, editors, etc. and 2. sync on what we need to get done.  
 
 ## Introductions
 **Marcos:** We should do a round of introductions. 
@@ -10,42 +10,42 @@ In attendance:
  * Ethan (independent dev), 
  * Marcos (Mozilla, WICG Chair), 
  * Viktor (dev with strong interest in components), 
- * Tommy (Indie web dev), Tantek (Mozilla, web standards),
- * Keith (web dev - works on large sites, working on book),  
+ * Tommy (Indie web dev),
+ * Tantek (Mozilla, web standards),
+ * Keith (web dev - works on large sites, working on a book),  
  * Jason (web dev in Boston, speaker/writer interest in fonts and responsive design), 
  * James (web dev), 
- * Dan (front-end lead, works from UK at bbc)
+ * Dan (front-end lead, works from UK at BBC),
  * Eric (web dev)
- * Tantek (Mozilla, standards contributor)
 
-**Ethan:** this groups would make a great cast for a heist movie on containers queries!
+**Ethan:** this group would make a great cast for a heist movie on containers queries!
 
-## Roles
+## Let’s write up use cases, and then ask spec people for help
 **Ethan:** Eric and I were tagged as potential chairs (by Marcos) - we were not sure how that would work, so we reached out to Marcos to see how this would work. 
 
 **Ethan:** basically we see this as a partnership with the CSS folks and implementers. We are doing the first leg of the work. 
 
-**Ethan:** As developers, we understand the problem deeply from a developer perspective. So, the first phase of our work would be to focus on use cases and reqs as we understand them.    
+**Ethan:** As developers, we understand the problem deeply from a developer perspective. So, the first phase of our work would be to focus on use cases and requirements as we understand them.    
 
 **Ethan:** looking at the [Responsive Images use cases document](http://usecases.responsiveimages.org) from the RICG was very helpful - because it outlines the problems, how the community tried to address those problems (via JS or whatever), and why those solutions were insufficient.
 
-**Ethan:** so, doing something similar for our group would be good to articulate from first principles: we don't need to focus proposing a CSS solution, just describe how things are being done and what problem we are trying to solve. 
+**Ethan:** so, doing something similar for our group, it would be good to articulate from first principles: we don't need to propose a CSS solution, just describe how things are being done and what problem we are trying to solve. 
 
-**Eric:** just echoing what Ethan said - we need to define the problem, and then see if we can get CSS and implementers to help us with the actual spec.
+**Eric:** just echoing what Ethan said - we need to define the problem, and then see if we can convince the CSSWG and implementers to help us solve it with an actual spec.
 
 **Marcos:** I agree with everything that Ethan and Eric said.
 
-**Jason:** it's good to have a feedback loop with implementers, as they understand the nuances.  
+**Jason:** it's good to have a feedback loop with implementers, as they understand the nuances.
 
 **Ethan:** so, if we quickly draft a use cases document, it would be good to present it to the CSS Working Group. We want to have a conversation with all parties.
 
-**Keith:** The concept of container queries has been happening for a long time. How can new people catch up?
+**Keith:** The concept of container queries has been happening for a long time. How can new people catch up? How do we know which things have been discussed?
 
-**Keith:** how do we know which things have been discussed?
+**Eric:** We’re a small enough group right now that the best way to catch up is probably just to ask questions.
 
-**Eric:** we should add documentation to the wiki on github. Otherwise, compiling resources on github... and ask questions.
+**Eric:** But we want to lower the bar for new people to come in, come up to speed quickly, and contribute – we should add documentation/links to the wiki on GitHub.
 
-**Jason:** I've been using the Wiki.
+**Jason:** I've been using the Wiki, the few links there already are great.
 
 ## Timeline for development
 
@@ -57,7 +57,7 @@ In attendance:
 
 **Dan:** how big should the document be? how much detail?
 
-**Eric:** the RespImg use cases document is quite long, but our can be much shorter.
+**Eric:** the Responsive Images use cases document is pretty long, but ours can be much shorter, as we aren’t up against as much resistance. There’s a lot of general agreement and understanding about the container query problem.
 
 **Marcos:** we should keep it about 3 pages - around 1500 words.
 
@@ -74,15 +74,15 @@ In attendance:
 
 **Marcos:** try to gather what's already out there with regards to content (particularly blog posts). People have thought long and hard about this stuff already, so we should leverage as much of that as possible. 
 
-**Ethan:** to go back to the roles, as I understand it, the Editors serve as point people for text. The Chairs deals with human issues.
+**Eric:** to go back to the roles, as I understand it, the Editors serve as point people, responsible for the text. The Chairs deal with human issues.
 
 **Jason:** what should we do with the current doc?
 
 **Marcos:** we should review it as a group, keep whatever is good - eject whatever is not. Please everyone read it.
 
-**Jason:** it's good to establish criteria to evaluate what is in the document - how are users affect?, how are developers?, etc.
+**Jason:** it's good to establish criteria to evaluate what is in the document - how are users affected?, how are developers?, etc.
 
-**Keith:** are there more use cases than the ones listed in the document?
+**Keith:** are there other use cases that used to be in the document?
 
 **Eric:** don't think so.
 
