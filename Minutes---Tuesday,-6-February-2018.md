@@ -88,7 +88,7 @@ In attendance:
 
 **Ethan:** Keith, if there anything you want to jump onto there, that would be great.
 
-**Ethan:** Eric and I volunteer to Chair. Tommy and Keith volunteer to edit.  
+**Ethan:** Eric and I volunteer to Chair. Tommy and Dan volunteer to edit.  
 
 **Marcos**: I'd like for Ethan to also contribute text and do some editing. 
 
