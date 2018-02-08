@@ -23,7 +23,7 @@ Chris Coyer also summarises several related articles on container queries, inclu
 
 [Ethan also responded](https://ethanmarcotte.com/wrote/a-bit-more-on-container-queries/) to Paul Robert Lloyd’s [Questioning Container Queries](https://paulrobertlloyd.com/2017/04/container_queries).
 
-[The Current State of Element Queries](https://webdesign.tutsplus.com/articles/the-current-state-of-element-queries--cms-29690), by Dennis Gaebel, does a great job of summing up how thinking on this issue has evolved the years.
+[The Current State of Element Queries](https://webdesign.tutsplus.com/articles/the-current-state-of-element-queries--cms-29690), by Dennis Gaebel, does a great job of summing up where things are at on this topic, right now.
 
 ## Use-cases and stop-gaps
 
