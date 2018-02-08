@@ -6,14 +6,6 @@ Sign up [here](https://join.slack.com/t/containerqueries/shared_invite/enQtMzA2O
 
 ## Upcoming events
 
-### (TBD) Kick off meeting
-
-Please attend if you can! Scheduling Doodle [here](https://doodle.com/poll/9gc58ythnvwswanf).
-
-On the agenda:
-- picking a group chair (or chairs)
-- picking a primary editor
-
 ### (2018-02-20) @ZeeCoder talk at [React London](https://react.london)
 
 Viktor is working on and soliciting feedback on this talk [here](https://github.com/ZeeCoder/react-london-container-queries).
