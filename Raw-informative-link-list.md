@@ -30,7 +30,7 @@ Dumping a bunch of things in here, for now. Some of these will be pulled out and
 - [How Style Scoping Works with Element Queries - Tommy Hodgins, 2016](http://codepen.io/tomhodgins/post/how-style-scoping-works-with-element-queries)
 - [What the Heck are Element Queries & Container Queries? - Tommy Hodgins, 2016](http://codepen.io/tomhodgins/post/what-the-heck-are-element-queries-container-queries)
 
-##2017 Articles
+## 2017 Articles
 
 - [Responsive CSS Patterns without Media Queries - Andy Kirk, 2017](https://www.sitepoint.com/responsive-css-patterns-without-media-queries/)
 - [The Edge of CSS, slides from talk given for DublinCSS - Tommy Hodgins, 2017](https://speakerdeck.com/tomhodgins/the-edge-of-css)
