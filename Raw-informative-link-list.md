@@ -32,6 +32,7 @@ Dumping a bunch of things in here, for now. Some of these will be pulled out and
 
 ## 2017 Articles
 
+- [The Current State of Element Queries, Dennis Gaebel 2017](https://webdesign.tutsplus.com/articles/the-current-state-of-element-queries--cms-29690)
 - [Responsive CSS Patterns without Media Queries - Andy Kirk, 2017](https://www.sitepoint.com/responsive-css-patterns-without-media-queries/)
 - [The Edge of CSS, slides from talk given for DublinCSS - Tommy Hodgins, 2017](https://speakerdeck.com/tomhodgins/the-edge-of-css)
 - [Why I Love Element Queries & You Should Too! - Tommy Hodgins, 2017](https://hashnode.com/post/why-i-love-element-queries-and-you-should-too-cizgq4uyy000m7m53dsyeghst)
