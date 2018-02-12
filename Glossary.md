@@ -14,7 +14,7 @@ A container query is an element query that works within one or both of the follo
 
 ### Circularity
 
-Circularity is present in CSS whenever the application of a property alters the validity rule that applied it. Circularity in CSS usually happens between 2 states (e.g. being hovered vs. not hovered), but with element queries comes the ability for authors to express circular styles without an upper bound on the number of intermediate states that can be reached.
+Circularity is present in CSS whenever the application of a property alters the validity of the rule that applied it. Circularity in CSS usually happens between 2 states (e.g. being hovered vs. not hovered), but with element queries comes the ability for authors to express circular styles without an upper bound on the number of intermediate states that can be reached.
 
 ### Group Body Rule
 
