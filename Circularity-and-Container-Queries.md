@@ -20,3 +20,9 @@ By inserting a giant loop into a once-linear process, container queries pose thr
 2. Even a sophisticated implementation fundamentally *requires* the browser to do loops and run layout *MULTIPLE (finite) TIMES*. Which is to say, container queries are *fundamentally* slower than media queries, and specs and implementations need to be mindful of potential performance impacts — *aka*, not open a pandora’s box of janky layout performance.
 
 
+***
+
+It's worth collating here any specific instances people have found where circularity may be an issue. Having as close to real world examples may come in handy when we come to considering this issue in more depth.
+
+Please add below!
+
