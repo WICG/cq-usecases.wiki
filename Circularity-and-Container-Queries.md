@@ -22,6 +22,9 @@ By inserting a giant loop into a once-linear process, container queries pose thr
 
 ***
 
+
+## Examples
+
 It's worth collating here any specific instances people have found where circularity may be an issue. Having as close to real world examples may come in handy when we come to considering this issue in more depth.
 
 Please add below!
